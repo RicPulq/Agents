@@ -8,3 +8,5 @@ Regra de Orquestração no Orca
     - isso deve acontecer pois no gitlab ci-cd roda uma validação no Merge Requeste da branch da demanda e a branch de onde ela derivou
 - Ações derivadas da mesma demanda apenas instancie um novo agente para executar
 - Se lançar mais de uma instância do worker  em paralelo na mesma worktree, divida as subtarefas em **arquivos totalmente separados** para evitar conflitos de escrita simultânea.
+- Utilize exclusivamente o Codex por padrão, inclusive para os workers e a delegação de subtarefas.
+- Utilize o Antigravity somente mediante solicitação explícita do usuário no prompt. Não utilize outros agentes, como Claude ou OpenCode.
