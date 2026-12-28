@@ -1,3 +1,8 @@
+---
+name: regra-de-orquestracao
+description: Aplique as regras de delegação, uso de worktrees e execução paralela com Codex quando uma tarefa no Orca puder ser delegada ou dividida entre agentes.
+---
+
 Regra de Orquestração no Orca
 - Quando estiver rodando dentro do Orca e a tarefa puder ser paralelizada ou delegada, atue apenas como orquestrador; não implemente diretamente.
 - Apenas leia os arquivos disponíveis para melhor planejar e delegar
